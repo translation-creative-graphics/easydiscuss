@@ -4,8 +4,8 @@
     <code>ar-SA</code>
     <name>Arabic</name>
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_ar-SA.zip</download>
-    <size>78804</size>
-    <updated>2026-08-29 16:50:02</updated>
+    <size>78814</size>
+    <updated>2026-12-12 18:35:14</updated>
     <progress>57</progress>
   </language>
   <language>
@@ -68,8 +68,8 @@
     <code>nl-NL</code>
     <name>Dutch</name>
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_nl-NL.zip</download>
-    <size>130556</size>
-    <updated>2026-08-29 16:55:12</updated>
+    <size>130551</size>
+    <updated>2026-12-12 18:35:10</updated>
     <progress>95</progress>
   </language>
   <language>
@@ -100,16 +100,16 @@
     <code>de-DE</code>
     <name>German</name>
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_de-DE.zip</download>
-    <size>82270</size>
-    <updated>2026-10-29 09:30:59</updated>
-    <progress>65</progress>
+    <size>92001</size>
+    <updated>2026-12-12 18:35:27</updated>
+    <progress>74</progress>
   </language>
   <language>
     <code>el-GR</code>
     <name>Greek</name>
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_el-GR.zip</download>
-    <size>120706</size>
-    <updated>2026-08-29 16:51:40</updated>
+    <size>120721</size>
+    <updated>2026-12-12 18:35:11</updated>
     <progress>77</progress>
   </language>
   <language>
@@ -196,8 +196,8 @@
     <code>ru-RU</code>
     <name>Russian</name>
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_ru-RU.zip</download>
-    <size>119722</size>
-    <updated>2026-08-29 16:56:19</updated>
+    <size>119738</size>
+    <updated>2026-12-12 18:35:21</updated>
     <progress>78</progress>
   </language>
   <language>
@@ -212,16 +212,16 @@
     <code>sl-SI</code>
     <name>Slovenian</name>
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_sl-SI.zip</download>
-    <size>95341</size>
-    <updated>2026-08-29 16:56:52</updated>
+    <size>95343</size>
+    <updated>2026-12-12 18:35:24</updated>
     <progress>72</progress>
   </language>
   <language>
     <code>es-ES</code>
     <name>Spanish</name>
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_es-ES.zip</download>
-    <size>121780</size>
-    <updated>2026-08-29 16:52:12</updated>
+    <size>121793</size>
+    <updated>2026-12-12 18:35:15</updated>
     <progress>92</progress>
   </language>
   <language>
@@ -244,8 +244,8 @@
     <code>tr-TR</code>
     <name>Turkish</name>
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_tr-TR.zip</download>
-    <size>123433</size>
-    <updated>2026-08-29 16:57:32</updated>
+    <size>123447</size>
+    <updated>2026-12-12 18:35:19</updated>
     <progress>93</progress>
   </language>
   <language>
