@@ -86,7 +86,7 @@
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_fi-FI.zip</download>
     <size>48456</size>
     <updated>2026-12-12 19:32:41</updated>
-    <progress>40</progress>
+    <progress>39</progress>
   </language>
   <language>
     <code>fr-FR</code>
@@ -100,8 +100,8 @@
     <code>de-DE</code>
     <name>German</name>
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_de-DE.zip</download>
-    <size>120574</size>
-    <updated>2026-12-12 19:32:41</updated>
+    <size>121208</size>
+    <updated>2026-12-13 15:10:16</updated>
     <progress>98</progress>
   </language>
   <language>
@@ -118,7 +118,7 @@
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_hu-HU.zip</download>
     <size>107644</size>
     <updated>2026-12-12 19:32:41</updated>
-    <progress>75</progress>
+    <progress>74</progress>
   </language>
   <language>
     <code>id-ID</code>
@@ -134,7 +134,7 @@
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_it-IT.zip</download>
     <size>119305</size>
     <updated>2026-12-12 19:32:41</updated>
-    <progress>91</progress>
+    <progress>90</progress>
   </language>
   <language>
     <code>ja-JP</code>
@@ -158,7 +158,7 @@
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_nb-NO.zip</download>
     <size>40999</size>
     <updated>2026-12-12 19:32:41</updated>
-    <progress>34</progress>
+    <progress>33</progress>
   </language>
   <language>
     <code>fa-IR</code>
@@ -166,7 +166,7 @@
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_fa-IR.zip</download>
     <size>63751</size>
     <updated>2026-12-12 19:32:41</updated>
-    <progress>50</progress>
+    <progress>49</progress>
   </language>
   <language>
     <code>pl-PL</code>
@@ -190,7 +190,7 @@
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_pt-BR.zip</download>
     <size>87742</size>
     <updated>2026-12-12 19:32:41</updated>
-    <progress>67</progress>
+    <progress>66</progress>
   </language>
   <language>
     <code>ru-RU</code>
@@ -222,7 +222,7 @@
     <download>https://github.com/translation-creative-graphics/easydiscuss/releases/download/latest/com_easydiscuss_es-ES.zip</download>
     <size>121412</size>
     <updated>2026-12-12 19:32:41</updated>
-    <progress>91</progress>
+    <progress>90</progress>
   </language>
   <language>
     <code>sv-SE</code>
